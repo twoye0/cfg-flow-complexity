@@ -40,7 +40,8 @@ python -m experiments.exp06_cfg_mechanism        # complexity rate along the flo
 python scripts/make_overview_figure.py           # the figure above
 ```
 
-Each run takes seconds to a few minutes on a laptop CPU.
+The saved outputs are already in `results/`, so the figure script runs without re-running anything. The
+experiment scripts integrate the flow and its Jacobian with float64 on the CPU and take more than ten minutes each.
 
 ## Results
 
